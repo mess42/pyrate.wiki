@@ -21,7 +21,7 @@ Ziel:
 * zuverlässige und robuste Optimierung; Der Optimierer soll so gestaltet sein, dass "typische" Merit-Funktionen in möglichst vielen Fällen ein gut konditioniertes Optimierungskriterium darstellen.
 
 Fernziel:
-* komplexe Optimierungs-Strategien und globaler Optimierer
+* komplexe Optimierungs-Strategien und globaler Optimierer (soft genetic, evolutionary, data base, neuronal network, ...)
 
 
 ## Speichern und Laden von Objektiven
@@ -43,6 +43,7 @@ Ziel:
 Fernziel:
 * Implementierung verschiedener Asphären- und Freiform-Beschreibungen
 (Forbes mild & stark, polynomielle Freiform, Zernike sag, ... )
+* Linearkombinationen? Grundform + Abweichung1 + ...
 
 
 
