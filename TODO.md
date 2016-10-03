@@ -2,7 +2,7 @@
       achieve a controled access to private variables but access them in a manner one would do for public variables (i.e. {\tt object.variable})
 * Check for algorithms and formulas which are only valid in rotational symmetric systems
 * Check for algorithms that are valid without immersion
-* Optical system has to calculate absolute positions of its surfaces (including tilt) referenced to a given coordinate system.
+* Optical system has to calculate absolute positions of its surfaces (including tilt) referenced to a given coordinate system. (OK)
 * Optical system has to calculate relative coordinate transforms (translation, rotation) between certain elements (OK)
 * Calculate coordinate transforms from ABCD/XYUV formalism
 * Calculate XYUV matrices as generalization of ABCD
