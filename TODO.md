@@ -3,20 +3,21 @@
 * Check for algorithms and formulas which are only valid in rotational symmetric systems
 * Check for algorithms that are valid without immersion
 * Optical system has to calculate absolute positions of its surfaces (including tilt) referenced to a given coordinate system.
-* Optical system has to calculate relative coordinate transforms (translation, rotation) between certain elements
+* Optical system has to calculate relative coordinate transforms (translation, rotation) between certain elements (OK)
 * Calculate coordinate transforms from ABCD/XYUV formalism
 * Calculate XYUV matrices as generalization of ABCD
 * Use some pilot ray (in optical axis system) for calculating (exact) intersection points at each surface, calculate local curvature at intersection point and calculate focal power in $x, y$. Calculate also tilt (and maybe decenter) of pilot ray at each surface. Combine both results as a matrix product in a resulting XYUV matrix
 * Consider whether XYUV matrices should be 4x4, 5x5, 6x6, or 7x7.
-* Raybundle.o array is referenced relative to the next surface vertex $\Rightarrow$ counter intuitive!
-* Use absolute coordinates for 2D and 3D drawing procedures every class one file
+* Raybundle.o array is referenced relative to the next surface vertex $\Rightarrow$ counter intuitive! (OK)
+* Use absolute coordinates for 2D and 3D drawing procedures (OK)
+* every class one file
 * Plots of typical rayfans, wave aberration, Seidel coefficients, aberration plots vs pupil or field coordinates, PSF, image simulation, MTF, OTF
 * ZMX import
 * ZMX export
-* GRIN (propagate function also for other materials)
+* GRIN (propagate function also for other materials), has to be adapted to LocalCoordinates
 * anisotropic media (uniaxial [partly in rtfm], biaxial)
 * Pupil aiming for infinite object/image distance
-* issue: getAllOptimizableVariables in opticalsystem?
+* issue: getAllOptimizableVariables in opticalsystem? (OK)
 * long term goal: investigate class structure to be simplified by design concepts of gang of four (Gamma, Helm, Johnson, Vlissides)
 * long term goal: interface for freecad (systematically implement functionality)
 * long term goal: Optimization: discrete for glass types, genetic/evolutionary algorithms
