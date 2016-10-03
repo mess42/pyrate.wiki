@@ -25,3 +25,4 @@
 * long term goal: polarization
 * long term goal: Fresnel coefficients, generalized for anisotropic media
 * long term goal: adaptors to physical classes for input/output => e.g. tikz output for optical system and ZMX import/export
+* decouple optimizer (at the moment only functions) from ClassWithOptimizableVariables
