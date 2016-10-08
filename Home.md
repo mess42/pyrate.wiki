@@ -2,10 +2,13 @@ Welcome to the pyrate wiki!
 # Status of pyrate (according to email communication)
 
 ## Unittests
-Due to the growing complexity of the program we have to write some unit tests for every functionality.
+Due to the growing complexity of the program we have to write some unittests for every functionality.
+
 Status: None
+
 Goal: 
 * Develop unittests
+
 Distant goal:
 * Every change in the internal structure has to pass the unittests
 
