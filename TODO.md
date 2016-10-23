@@ -1,3 +1,9 @@
+* Reorganize file structure of PyrateWorkbench
+    * One file for every menu
+    * Textfiles for text enumerations
+    * Dialog py files (one file per large dialog, for smaller same type dialogs also one file)
+    * Dialog ui files
+    * One file for appropriate commands/tools, loosly organized like the menu structure (FieldTools, AimingTools, CreationTools, ViewTools, OptimizeTools, ...)
 * Split up ClassWithOptimizableVariables and Optimizer class. This gives the opportunity to plug in every ClassWithOptimizableVariables with some merit function and some update procedure into the optimizer. This is useful if one not only wants to optimize a complete system but another structure.
 * minor: use private variables {\tt \underline{\;}\,\underline{\;}variable} and {\tt @property} and {\tt @variable.setter} getter and setter decorators to
       achieve a controled access to private variables but access them in a manner one would do for public variables (i.e. {\tt object.variable})
