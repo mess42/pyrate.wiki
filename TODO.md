@@ -1,4 +1,4 @@
-* Interface: write a PropertyPythonObject class for use in FreeCAD to edit source code of a python function and save it as a code object or perform an evaluation. This should be useful for pickups, solves or the merit function
+* Interface: Multi configurations? Implementation in core code or in interface code?
 * Interface: write factory classes for materials, shapes and apertures (to create a certain type by giving a string argument; write string to type conversion into txt file)
 * Reorganize file structure of PyrateWorkbench
     * One file for every menu
