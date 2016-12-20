@@ -6,7 +6,10 @@
 
 ## Gui
 
-* Interface: Multi configurations? Implementation in core code or in interface code?
+* Interface: Multi configurations (Delta of systems)? Implementation in core code or in interface code?
+     * Extra file in core code: calculate diff, provide diff and "calculate" new system from diff and old system
+     * Variables with different values between different configurations
+     * Check for cyclic dependencies
 * Interface: write factory classes for materials, shapes and apertures (to create a certain type by giving a string argument; write string to type conversion into txt file)
 * File structure of PyrateWorkbench
     * One file for every menu
@@ -19,6 +22,7 @@
 
 ## Core
 
+* Pyrate: Base class with naming (like in LocalCoordinates) to provide a scheme were certain optimizable variables come from
 * Implement field sampling algorithms on a ready to use basis
 * Unify observer functionality
 * Unify velocity critical parts under numpy (build large matrices which can be treated by numpy)
