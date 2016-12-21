@@ -22,6 +22,7 @@
 
 ## Core
 
+* Wavelengths in mm!
 * Definition of surfaces, materials, apertures, ... not in constructor(TBD, or keyword based), try to implement convience functions for highly symmetrical systems with sequential design
 * Pyrate: Base class with naming (like in LocalCoordinates) to provide a scheme were certain optimizable variables come from
 * Implement field sampling algorithms on a ready to use basis
