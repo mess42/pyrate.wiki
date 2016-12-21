@@ -27,7 +27,7 @@
 * Implement field sampling algorithms on a ready to use basis
 * Unify observer functionality
 * Unify velocity critical parts under numpy (build large matrices which can be treated by numpy)
-* Check wavelength dependency of aim and ray
+* Check wavelength dependency of aim and ray: aiming should be monochromatic and determines the stop size, all other wavelengths follow the size of the stop
 * ~~Split up ClassWithOptimizableVariables and Optimizer class. This gives the opportunity to plug in every ClassWithOptimizableVariables with some merit function and some update procedure into the optimizer. This is useful if one not only wants to optimize a complete system but another structure.~~
 * minor: use private variables {\tt \underline{\;}\,\underline{\;}variable} and {\tt @property} and {\tt @variable.setter} getter and setter decorators to achieve a controled access to private variables but access them in a manner one would do for public variables (i.e. {\tt object.variable})
 * Check for algorithms and formulas which are only valid in rotational symmetric systems
@@ -36,8 +36,6 @@
 * ~~Optical system has to calculate relative coordinate transforms (translation, rotation) between certain elements (OK)~~
 * Calculate coordinate transforms from ABCD/XYUV formalism
 * Calculate XYUV matrices as generalization of ABCD
-* Use some pilot ray (in optical axis system) for calculating (exact) intersection points at each surface, calculate local curvature at intersection point and calculate focal power in $x, y$. Calculate also tilt (and maybe decenter) of pilot ray at each surface. Combine both results as a matrix product in a resulting XYUV matrix
-* Consider whether XYUV matrices should be 4x4, 5x5, 6x6, or 7x7.
 * ~~Raybundle.o array is referenced relative to the next surface vertex $\Rightarrow$ counter intuitive! (OK)~~
 * ~~Use absolute coordinates for 2D and 3D drawing procedures (OK)~~
 * every class one file
@@ -46,13 +44,19 @@
 * ZMX export
 * GRIN (propagate function also for other materials), has to be adapted to LocalCoordinates
 * anisotropic media (uniaxial [partly in rtfm], biaxial)
-* Pupil aiming for infinite object/image distance
 * ~~issue: getAllOptimizableVariables in opticalsystem? (OK)~~
 * long term goal: investigate class structure to be simplified by design concepts of gang of four (Gamma, Helm, Johnson, Vlissides)
 * long term goal: interface for freecad (systematically implement functionality)
 * long term goal: Optimization: discrete for glass types, genetic/evolutionary algorithms
 * long term goal: Image System data base and paraxial layout wizard
 * long term goal: polarization
-* long term goal: Fresnel coefficients, generalized for anisotropic media
 * long term goal: adaptors to physical classes for input/output => e.g. tikz output for optical system and ZMX import/export
 
+## RTFM
+
+* double check Quadratic form intersection, take care especially for possibly missing factors of 2
+* Pupil aiming for infinite object/image distance
+* long term goal: Fresnel coefficients, generalized for anisotropic media
+* long term goal: develop a pilot ray concept to replace the ABCD aiming formalism
+* Use some pilot ray (in optical axis system) for calculating (exact) intersection points at each surface, calculate local curvature at intersection point and calculate focal power in $x, y$. Calculate also tilt (and maybe decenter) of pilot ray at each surface. Combine both results as a matrix product in a resulting XYUV matrix
+* Consider whether XYUV matrices should be 4x4, 5x5, 6x6, or 7x7.
