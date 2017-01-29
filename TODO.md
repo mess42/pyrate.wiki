@@ -3,6 +3,8 @@
 ## Licensing
 
 * TBD: Is there a chance to relax the licensing model to be compatible with FreeCAD (i.e. LGPLv2 or later)?
+* TBD: Is the GPLv2 or later appropriate for the manual?
+
 
 ## Gui
 
@@ -46,11 +48,12 @@
 * GRIN (propagate function also for other materials), has to be adapted to LocalCoordinates
 * anisotropic media (uniaxial [partly in rtfm], biaxial)
 * ~~issue: getAllOptimizableVariables in opticalsystem? (OK)~~
+* include polarization
+* make E-field and Wavevector the fundamental parameters of a raybundle. The direction shall not be stored, but dynamically calculated by a method. (The ray can easily calculate the Poynting vector direction from E and k only. Calculating the wavevector from S is a mess. So E and k must be the fundamental values. The method ensures the direction is always calculated from current values and up to date)
 * long term goal: investigate class structure to be simplified by design concepts of gang of four (Gamma, Helm, Johnson, Vlissides)
 * long term goal: interface for freecad (systematically implement functionality)
 * long term goal: Optimization: discrete for glass types, genetic/evolutionary algorithms
 * long term goal: Image System data base and paraxial layout wizard
-* long term goal: polarization
 * long term goal: adaptors to physical classes for input/output => e.g. tikz output for optical system and ZMX import/export
 
 ## RTFM
