@@ -4,7 +4,7 @@
 
 We assume that you already forked the original repo and that
 you cloned this fork to your local system. Since your original fork
-is added as remote already, you don't care about that. But you have to
+is added as remote already, you don't have to care about that. But you have to
 add the original (upstream) repo to your remotes, to stay up-to-date with it
 ```
     git remote add upstream git_repo_you_forked_from
@@ -13,7 +13,7 @@ add the original (upstream) repo to your remotes, to stay up-to-date with it
 ## Development directly on the master branch (highly discouraged)
 Since this is a small project and everybody works on disjoint parts of the code,
 the development took place directly on the master. This workflow is comparable to
-the workflow on subversion.
+the workflow of subversion.
 ```
     git fetch upstream
     git checkout master
@@ -23,14 +23,14 @@ the workflow on subversion.
     git push
 ```
 When you are done, open a pull request (PR). Note that further changes to your fork master branch go
-directly into the opened PR. Therefore either the PR is merged immediately or you use the workflow model
-of the next section.
+directly into the opened PR which is maybe not intended since the new changes may be connected to a new feature.
+Therefore either the PR is merged immediately or you use the workflow model of the next section.
 
 ## The fork and branch workflow (for a single person)
 For a more detailled description of this workflow please 
 visit http://blog.scottlowe.org/2015/01/27/using-fork-branch-git-workflow/
 Typically one branch is used to implement exactly one feature. This makes
-it easy to work together on the code without braking the master branch due to
+it easy to work together on the code without breaking the master branch due to
 an intermediate commit. Therefore a branch is referred also as feature branch.
 
 The first part is the same as for the model above:
