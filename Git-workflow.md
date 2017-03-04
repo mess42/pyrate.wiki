@@ -33,5 +33,28 @@ Typically one branch is used to implement exactly one feature. This makes
 it easy to work together on the code without braking the master branch due to
 an intermediate commit. Therefore a branch is referred also as feature branch.
 
+The first part is the same as for the model above:
+```
+    git fetch upstream
+    git checkout master
+    git merge upstream/master
+```
+Now your master branch is up-to-date in comparison to the original repo.
+To develop on your branch perform the following steps:
+```
+    git checkout -b feature_branch
+    # implement your feature
+    git commit -a -m 'my_feature: message'
+    git push origin feature_branch
+```
+Now make a PR. The maintainer of the original repo can now merge your branch
+into his repo. (TODO: how to do it?)
+After merging your branch into the original repo, you may delete your feature branch.
+```
+    git branch -d feature_branch
+    git push origin master
+    git push --delete origin feature_branch
+```
+
 ## Working together on a single branch
 ...
