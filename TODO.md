@@ -22,7 +22,7 @@
 * Reorganize the constructors for certain objects and unify calling convention (doc, optical system, ...)
 * Use Proxy property of FC object as "firewall" to prevent FC from JSON classes without coupling to JSON
 
-## Core
+## Core quick to do's
 
 * Wavelengths in mm!
 * Definition of surfaces, materials, apertures, ... not in constructor(TBD, or keyword based), try to implement convience functions for highly symmetrical systems with sequential design
@@ -50,11 +50,29 @@
 * ~~issue: getAllOptimizableVariables in opticalsystem? (OK)~~
 * include polarization
 * make E-field and Wavevector the fundamental parameters of a raybundle. The direction shall not be stored, but dynamically calculated by a method. (The ray can easily calculate the Poynting vector direction from E and k only. Calculating the wavevector from S is a mess. So E and k must be the fundamental values. The method ensures the direction is always calculated from current values and up to date)
-* long term goal: investigate class structure to be simplified by design concepts of gang of four (Gamma, Helm, Johnson, Vlissides)
-* long term goal: interface for freecad (systematically implement functionality)
-* long term goal: Optimization: discrete for glass types, genetic/evolutionary algorithms
-* long term goal: Image System data base and paraxial layout wizard
-* long term goal: adaptors to physical classes for input/output => e.g. tikz output for optical system and ZMX import/export
+* make k master and d slave
+* traceToNextSurface should call surfaces, not its materials
+
+## Core Non-sequential branch
+* Background medium
+* Volumes constrained by several surfaces and exactly one material
+* Surface shapes are in local coordinates
+* nonseq has always fixed apertures, sequential optionally
+* seq has a list of surfaces, that are to be hit one by one; nonseq searches itself
+* Optical Element class for cemented lenses ?
+
+
+## Core long term goals
+* investigate class structure to be simplified by design concepts of gang of four (Gamma, Helm, Johnson, Vlissides)
+* interface for freecad (systematically implement functionality)
+* Optimization: discrete for glass types, genetic/evolutionary algorithms
+* Image System data base and paraxial layout wizard
+* adaptors to physical classes for input/output => e.g. tikz output for optical system and ZMX import/export
+* adapt core so that non-sequential raytracing of 3D lenses becomes possible
+* increase numerical efficiency
+* split up pyrate in a raytracing core and surrounding stuff
+* Convenience functions: simple lens systems should be as easy to set up as simple lens systems in Zemax
+* new Lens Editor GUI concept
 
 ## RTFM
 
