@@ -62,6 +62,7 @@
 * refer shapes to local coordinate systems
 * refer apertures to local coordinate systems
 * material.propagate should consider apertures again (after aperture includes local coordinate systems)
+* raybundle.clone() is not elegant: requires maintenance every time raybundle is modified
 
 ## Core Non-sequential branch
 * Background medium
