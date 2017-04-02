@@ -63,7 +63,9 @@
 * refer apertures to local coordinate systems
 * material.propagate should consider apertures again (after aperture includes local coordinate systems)
 * raybundle.clone() is not elegant: requires maintenance every time raybundle is modified
-* split parts in surfsahpe.intersect that are used for all surface types (coordinate transfromation) into base class functionality
+* split parts in surfshape.intersect that are used for all surface types (coordinate transfromation) into base class functionality
+* make all demos work again (with opticalElements)
+* make a unit test: set up system, calculate rays in Zemax and compare ray position results in all intermediate planes
 
 ## Core Non-sequential branch
 * Background medium
