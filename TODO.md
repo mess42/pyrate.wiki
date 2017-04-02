@@ -58,7 +58,10 @@
 * write Sellmeier material compatible with refractiveindex.info nomenclature
 * mark surfshape functions whether they live in local or global coordinates
 * correct E-field refraction to Fresnel compatibility
-* refer materials and shapes to local coordinate systems, not the surface
+* refer materials to local coordinate systems
+* refer shapes to local coordinate systems
+* refer apertures to local coordinate systems
+
 
 ## Core Non-sequential branch
 * Background medium
