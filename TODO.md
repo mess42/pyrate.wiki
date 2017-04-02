@@ -66,6 +66,7 @@
 * split parts in surfshape.intersect that are used for all surface types (coordinate transfromation) into base class functionality
 * make all demos work again (with opticalElements)
 * make a unit test: set up system, calculate rays in Zemax and compare ray position results in all intermediate planes
+* replace default arguments =[] in function headers with =None
 
 ## Core Non-sequential branch
 * Background medium
