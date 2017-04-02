@@ -4,7 +4,8 @@
 
 * TBD: Is there a chance to relax the licensing model to be compatible with FreeCAD (i.e. LGPLv2 or later)?
 * TBD: Is the GPLv2 or later appropriate for the manual?
-
+* TBD: Do the Github Terms of Service violate the GPL ?
+* TBD: check whether http://refractiveindex.info allows inclusion of its material database
 
 ## Gui
 
@@ -24,7 +25,7 @@
 
 ## Core quick to do's
 
-* Wavelengths in mm!
+* ~~Wavelengths in mm!(OK)~~
 * Definition of surfaces, materials, apertures, ... not in constructor(TBD, or keyword based), try to implement convience functions for highly symmetrical systems with sequential design
 * Pyrate: Base class with naming (like in LocalCoordinates) to provide a scheme were certain optimizable variables come from
 * Implement field sampling algorithms on a ready to use basis
@@ -43,15 +44,18 @@
 * ~~Use absolute coordinates for 2D and 3D drawing procedures (OK)~~
 * every class one file
 * Plots of typical rayfans, wave aberration, Seidel coefficients, aberration plots vs pupil or field coordinates, PSF, image simulation, MTF, OTF
-* ZMX import
+* ZMX import (requires material database, requires a lot of reverse engineering)
 * ZMX export
 * GRIN (propagate function also for other materials), has to be adapted to LocalCoordinates
 * anisotropic media (uniaxial [partly in rtfm], biaxial)
 * ~~issue: getAllOptimizableVariables in opticalsystem? (OK)~~
-* include polarization
+* include Fresnel formulas in refraction method -> polarization and field strength
 * make E-field and Wavevector the fundamental parameters of a raybundle. The direction shall not be stored, but dynamically calculated by a method. (The ray can easily calculate the Poynting vector direction from E and k only. Calculating the wavevector from S is a mess. So E and k must be the fundamental values. The method ensures the direction is always calculated from current values and up to date)
-* make k master and d slave
-* traceToNextSurface should call surfaces, not its materials
+* ~~traceToNextSurface should call surfaces, not its materials (OK)~~
+* write a header for every function and method
+* unify format of headers
+* rewrite functions with more than 5 arguments
+* write Sellmeier material compatible with refractiveindex.info nomenclature
 
 ## Core Non-sequential branch
 * Background medium
