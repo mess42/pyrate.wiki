@@ -63,6 +63,7 @@
 * refer apertures to local coordinate systems
 * material.propagate should consider apertures again (after aperture includes local coordinate systems)
 * raybundle.clone() is not elegant: requires maintenance every time raybundle is modified
+* split parts in surfsahpe.intersect that are used for all surface types (coordinate transfromation) into base class functionality
 
 ## Core Non-sequential branch
 * Background medium
