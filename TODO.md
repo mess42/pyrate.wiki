@@ -67,6 +67,7 @@
 * make all demos work again (with opticalElements)
 * make a unit test: set up system, calculate rays in Zemax and compare ray position results in all intermediate planes
 * replace default arguments =[] in function headers with =None
+* remove outdated classes (opticalSystemOld etc)
 
 ## Core Non-sequential branch
 * Background medium
