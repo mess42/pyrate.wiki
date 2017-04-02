@@ -61,7 +61,7 @@
 * refer materials to local coordinate systems
 * refer shapes to local coordinate systems
 * refer apertures to local coordinate systems
-
+* material.propagate should consider apertures again (after aperture includes local coordinate systems)
 
 ## Core Non-sequential branch
 * Background medium
