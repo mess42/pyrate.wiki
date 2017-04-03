@@ -68,7 +68,11 @@
 * make a unit test: set up system, calculate rays in Zemax and compare ray position results in all intermediate planes
 * replace default arguments =[] in function headers with =None
 * remove outdated classes (opticalSystemOld etc)
-* remove #print from debuggung
+* remove #print from debugging
+* add invariant form of dispersion to rtfm
+* add derivative of dispersion to rtfm/staging/pilot
+* add NA in XYUV: NA = k-bandwidth for given meridional plane
+* add F# in XYUV: F# = effective exposure in (paraxial) image plane
 
 ## Core Non-sequential branch
 * Background medium
