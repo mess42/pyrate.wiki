@@ -70,10 +70,6 @@
 * replace default arguments =[] in function headers with =None
 * remove outdated classes (opticalSystemOld etc)
 * remove #print from debugging
-* add invariant form of dispersion to rtfm
-* add derivative of dispersion to rtfm/staging/pilot
-* add NA in XYUV: NA = k-bandwidth for given meridional plane
-* add F# in XYUV: F# = effective exposure in (paraxial) image plane
 * check whether it is necessary that rasters put special rays (chief) at first raster positions
 * replace calculation of valid in constantindexglass.refract() : complex valued epsilons will never return real wavevectors; use damping criterion instead; damping can occur by both propagation and refraction; one check per propagate+refract cycle may be sufficient
 
@@ -105,4 +101,8 @@
 * long term goal: Fresnel coefficients, generalized for anisotropic media
 * long term goal: develop a pilot ray concept to replace the ABCD aiming formalism
 * Use some pilot ray (in optical axis system) for calculating (exact) intersection points at each surface, calculate local curvature at intersection point and calculate focal power in $x, y$. Calculate also tilt (and maybe decenter) of pilot ray at each surface. Combine both results as a matrix product in a resulting XYUV matrix
-* Consider whether XYUV matrices should be 4x4, 5x5, 6x6, or 7x7.
+* ~~Consider whether XYUV matrices should be 4x4, 5x5, 6x6, or 7x7.~~ (4x4)
+* add invariant form of dispersion to rtfm
+* add derivative of dispersion to rtfm/staging/pilot
+* add NA in XYUV: NA = k-bandwidth for given meridional plane
+* add F# in XYUV: F# = effective exposure in (paraxial) image plane
