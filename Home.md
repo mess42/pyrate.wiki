@@ -1,4 +1,8 @@
 Welcome to the pyrate wiki!
+
+![Pyrate system with 20 field points](https://cloud.githubusercontent.com/assets/12564815/20868818/1c4fcd32-ba65-11e6-92c5-370449155fe6.png)
+
+
 # Status of pyrate (according to email communication)
 
 ## Formulas
