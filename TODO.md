@@ -74,6 +74,7 @@
 * add derivative of dispersion to rtfm/staging/pilot
 * add NA in XYUV: NA = k-bandwidth for given meridional plane
 * add F# in XYUV: F# = effective exposure in (paraxial) image plane
+* check whether it is necessary that rasters put special rays (chief) at first raster positions
 
 ## Core Non-sequential branch
 * Background medium
