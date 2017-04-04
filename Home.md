@@ -2,6 +2,8 @@ Welcome to the pyrate wiki!
 
 ![Pyrate sytem achromat](https://cloud.githubusercontent.com/assets/12564815/24621643/81348620-18a2-11e7-9d04-4a6c8c591c16.png)
 
+![Mirrors with pilot rays](https://cloud.githubusercontent.com/assets/12564815/24681401/4fced7e0-1995-11e7-8b1f-724e0fcc936b.png)
+
 ![Pyrate system with 100 circular field points](https://cloud.githubusercontent.com/assets/12564815/21287091/7c56f076-c464-11e6-9cf9-5d623be63db6.png)
 
 # Status of pyrate (according to email communication)
