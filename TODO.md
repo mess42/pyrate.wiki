@@ -6,6 +6,7 @@
 * TBD: Is the GPLv2 or later appropriate for the manual?
 * TBD: Do the Github Terms of Service violate the GPL ?
 * TBD: check whether http://refractiveindex.info allows inclusion of its material database
+* TBD: The authors list in the header of each source file is annoying due to being up-to-date reasons: Is it possible to use an authors.txt file and only write the standard disclaimer into the file (together with a years range)?
 
 ## Gui
 
