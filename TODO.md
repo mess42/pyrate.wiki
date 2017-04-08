@@ -94,6 +94,8 @@
 * split up pyrate in a raytracing core and surrounding stuff
 * Convenience functions: simple lens systems should be as easy to set up as simple lens systems in Zemax
 * new Lens Editor GUI concept
+* real ray aiming
+* concept to model vignetting during optimization
 
 ## RTFM
 
