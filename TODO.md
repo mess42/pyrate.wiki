@@ -73,6 +73,7 @@
 * remove #print from debugging
 * check whether it is necessary that rasters put special rays (chief) at first raster positions
 * replace calculation of valid in constantindexglass.refract() : complex valued epsilons will never return real wavevectors; use damping criterion instead; damping can occur by both propagation and refraction; one check per propagate+refract cycle may be sufficient
+* infinite conjugate aiming
 
 ## Core Non-sequential branch
 * Background medium
