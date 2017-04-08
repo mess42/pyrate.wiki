@@ -57,17 +57,6 @@ Goal:
 Distant goal:
 * Every change in the internal structure has to pass the unittests
 
-## Aiming
-Status: pyrate kann für objektseitig endlich konjugierte Systeme nach einem paraxialen ABCD-Modell in die Pupille zielen.
-
-Ziel:
-* Entwicklung eines Pilot-Strahl-Konzepts und Anpassung der bisherigen Funktionen auf das neue Konzept
-* Unterstützung unendlich konjugierter Systeme 
-
-Fernziel:
-* Option für iteratives (langsames) Zielen mit echten (nicht-paraxialen) Strahlen für Systeme mit Pupillenaberration
-* Konzept für Systeme mit Vignettierung
-
 ## Optimierung
 Status: Die optimierbaren Variablen mögen pickles nicht.
 
