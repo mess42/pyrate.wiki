@@ -16,6 +16,10 @@ Circular field sampling in FreeCAD Gui.
 
 Comparison of real raytrace (blue) with parabasal raytrace (orange).
 
+![Prism](https://cloud.githubusercontent.com/assets/12564815/24831016/aedcb9d8-1c91-11e7-9ee1-2dcf4f3365b2.png)
+
+Equal sided prism with blue and red light being dispersed.
+
 # Status of pyrate (according to email communication)
 
 ## Formulas
