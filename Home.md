@@ -7,7 +7,7 @@ Pyrate is a program for scientific optical lens design. It is planned as a
 scripting library which could be used to easily set up an initial optical design,
 optimize the appropriate variables, review the results, and do some analysis.
 
-We decided to use ![FreeCAD](https://freecadweb.org) as a graphical front end.
+We decided to use FreeCAD (https://freecadweb.org) as a graphical front end.
 Due to our last refactor the GUI functionality is broken at the moment.
 
 For the underlying physical stuff, please read the fundamental manual. :-)
