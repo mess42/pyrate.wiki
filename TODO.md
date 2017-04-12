@@ -80,7 +80,7 @@
 * Volumes constrained by several surfaces and exactly one material
 * ~~Surface shapes are in local coordinates~~
 * nonseq has always fixed apertures, sequential optionally
-* ~~seq has a list of surfaces, that are to be hit one by one; nonseq searches itself~~ (what about multiple hits of the same surface?)
+* ~~seq has a list of surfaces, that are to be hit one by one~~; nonseq searches itself (what about multiple hits of the same surface?)
 * ~~Optical Element class for cemented lenses ?~~
 
 
@@ -105,7 +105,7 @@
 * long term goal: Fresnel coefficients, generalized for anisotropic media
 * long term goal: develop a pilot ray concept to replace the ABCD aiming formalism
 * Use some pilot ray (in optical axis system) for calculating (exact) intersection points at each surface, calculate local curvature at intersection point and calculate focal power in $x, y$. Calculate also tilt (and maybe decenter) of pilot ray at each surface. Combine both results as a matrix product in a resulting XYUV matrix
-* ~~Consider whether XYUV matrices should be 4x4, 5x5, 6x6, or 7x7.~~ (4x4)
+* ~~Consider whether XYUV matrices should be 4x4, 5x5, 6x6, or 7x7.~~ (4 + 2)x(4 + 2)
 * ~~add invariant form of dispersion to rtfm~~
 * ~~add derivative of dispersion to rtfm/staging/pilot~~
 * add NA in XYUV: NA = k-bandwidth for given meridional plane
