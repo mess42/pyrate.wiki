@@ -27,7 +27,7 @@
 ## Core quick to do's
 
 * ~~Wavelengths in mm!(OK)~~
-* Definition of surfaces, materials, apertures, ... not in constructor(TBD, or keyword based), try to implement convience functions for highly symmetrical systems with sequential design
+* ~~Definition of surfaces, materials, apertures, ... not in constructor(TBD, or keyword based), try to implement convience functions for highly symmetrical systems with sequential design (OK, refactoring done, convenience started)~~
 * Pyrate: Base class with naming (like in LocalCoordinates) to provide a scheme were certain optimizable variables come from
 * Implement field sampling algorithms on a ready to use basis
 * Unify observer functionality
@@ -47,7 +47,7 @@
 * Plots of typical rayfans, wave aberration, Seidel coefficients, aberration plots vs pupil or field coordinates, PSF, image simulation, MTF, OTF
 * ZMX import (requires material database, requires a lot of reverse engineering)
 * ZMX export
-* GRIN (propagate function also for other materials), has to be adapted to LocalCoordinates
+* ~~GRIN (propagate function also for other materials), has to be adapted to LocalCoordinates~~
 * anisotropic media (uniaxial [partly in rtfm], biaxial)
 * ~~issue: getAllOptimizableVariables in opticalsystem? (OK)~~
 * include Fresnel formulas in refraction method -> polarization and field strength
@@ -59,29 +59,29 @@
 * write Sellmeier material compatible with refractiveindex.info nomenclature
 * mark surfshape functions whether they live in local or global coordinates
 * correct E-field refraction to Fresnel compatibility
-* refer materials to local coordinate systems
-* refer shapes to local coordinate systems
-* refer apertures to local coordinate systems
-* material.propagate should consider apertures again (after aperture includes local coordinate systems)
+* ~~refer materials to local coordinate systems~~
+* ~~refer shapes to local coordinate systems~~
+* ~~refer apertures to local coordinate systems~~
+* ~~material.propagate should consider apertures again (after aperture includes local coordinate systems)~~
 * raybundle.clone() is not elegant: requires maintenance every time raybundle is modified
 * split parts in surfshape.intersect that are used for all surface types (coordinate transfromation) into base class functionality
-* make all demos work again (with opticalElements)
+* ~~make all demos work again (with opticalElements)~~
 * repair examples in class file footers
 * make a unit test: set up system, calculate rays in Zemax and compare ray position results in all intermediate planes
-* replace default arguments =[] in function headers with =None
-* remove outdated classes (opticalSystemOld etc)
+* ~~replace default arguments =[] in function headers with =None~~
+* ~~remove outdated classes (opticalSystemOld etc)~~
 * remove #print from debugging
 * check whether it is necessary that rasters put special rays (chief) at first raster positions
 * replace calculation of valid in constantindexglass.refract() : complex valued epsilons will never return real wavevectors; use damping criterion instead; damping can occur by both propagation and refraction; one check per propagate+refract cycle may be sufficient
 * infinite conjugate aiming
 
 ## Core Non-sequential branch
-* Background medium
+* ~~Background medium~~
 * Volumes constrained by several surfaces and exactly one material
-* Surface shapes are in local coordinates
+* ~~Surface shapes are in local coordinates~~
 * nonseq has always fixed apertures, sequential optionally
-* seq has a list of surfaces, that are to be hit one by one; nonseq searches itself
-* Optical Element class for cemented lenses ?
+* ~~seq has a list of surfaces, that are to be hit one by one; nonseq searches itself~~ (what about multiple hits of the same surface?)
+* ~~Optical Element class for cemented lenses ?~~
 
 
 ## Core long term goals
@@ -106,7 +106,7 @@
 * long term goal: develop a pilot ray concept to replace the ABCD aiming formalism
 * Use some pilot ray (in optical axis system) for calculating (exact) intersection points at each surface, calculate local curvature at intersection point and calculate focal power in $x, y$. Calculate also tilt (and maybe decenter) of pilot ray at each surface. Combine both results as a matrix product in a resulting XYUV matrix
 * ~~Consider whether XYUV matrices should be 4x4, 5x5, 6x6, or 7x7.~~ (4x4)
-* add invariant form of dispersion to rtfm
-* add derivative of dispersion to rtfm/staging/pilot
+* ~~add invariant form of dispersion to rtfm~~
+* ~~add derivative of dispersion to rtfm/staging/pilot~~
 * add NA in XYUV: NA = k-bandwidth for given meridional plane
 * add F# in XYUV: F# = effective exposure in (paraxial) image plane
