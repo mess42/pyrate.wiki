@@ -7,6 +7,7 @@
 * TBD: Do the Github Terms of Service violate the GPL ?
 * TBD: check whether http://refractiveindex.info allows inclusion of its material database
 * TBD: The authors list in the header of each source file is annoying due to being up-to-date reasons: Is it possible to use an authors.txt file and only write the standard disclaimer into the file (together with a years range)?
+* TBD: is it possible to refer to the commit dates instead of writing a years range ?
 
 ## Gui
 
@@ -71,9 +72,10 @@
 * ~~replace default arguments =[] in function headers with =None~~
 * ~~remove outdated classes (opticalSystemOld etc)~~
 * remove #print from debugging
-* check whether it is necessary that rasters put special rays (chief) at first raster positions
+* ~~check whether it is necessary that rasters put special rays (chief) at first raster positions~~
 * replace calculation of valid in constantindexglass.refract() : complex valued epsilons will never return real wavevectors; use damping criterion instead; damping can occur by both propagation and refraction; one check per propagate+refract cycle may be sufficient
 * infinite conjugate aiming
+* model glass should provide a constraint method, limiting the optimizableVariable values to regions in the Abbe-diagram and Pgf-diagram where glasses exist. Usage of this method by the optimizer as constraint is optional.
 
 ## Core Non-sequential branch
 * ~~Background medium~~
