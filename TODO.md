@@ -4,17 +4,13 @@
 
 * TBD: Is there a chance to relax the licensing model to be compatible with FreeCAD (i.e. LGPLv2 or later)?
 * TBD: Is the GPLv2 or later appropriate for the manual?
-* TBD: Do the Github Terms of Service violate the GPL ?
+* TBD: Do the Github Terms of Service violate the GPL?
 * TBD: check whether http://refractiveindex.info allows inclusion of its material database
 * TBD: The authors list in the header of each source file is annoying due to being up-to-date reasons: Is it possible to use an authors.txt file and only write the standard disclaimer into the file (together with a years range)?
-* TBD: is it possible to refer to the commit dates instead of writing a years range ?
+* TBD: is it possible to refer to the commit dates instead of writing a years range? (please provide an example)
 
 ## Gui
 
-* Interface: Multi configurations (Delta of systems)? Implementation in core code or in interface code?
-     * Extra file in core code: calculate diff, provide diff and "calculate" new system from diff and old system
-     * Variables with different values between different configurations
-     * Check for cyclic dependencies
 * Interface: write factory classes for materials, shapes and apertures (to create a certain type by giving a string argument; write string to type conversion into txt file)
 * File structure of PyrateWorkbench
     * One file for every menu
@@ -24,8 +20,11 @@
     * One file for appropriate commands/tools, loosly organized like the menu structure (FieldTools, AimingTools, CreationTools, ViewTools, OptimizeTools, ...)
 * Reorganize the constructors for certain objects and unify calling convention (doc, optical system, ...)
 * Use Proxy property of FC object as "firewall" to prevent FC from JSON classes without coupling to JSON
+* Provide FC-core interface class stub
+* Discuss useful interface between both to prevent FC interface from breaking after restructuring/refactoring of core
 
 ## Core quick to do's
+
 
 * ~~Wavelengths in mm!(OK)~~
 * ~~Definition of surfaces, materials, apertures, ... not in constructor(TBD, or keyword based), try to implement convience functions for highly symmetrical systems with sequential design (OK, refactoring done, convenience started)~~
@@ -58,7 +57,7 @@
 * unify format of headers
 * rewrite functions with more than 5 arguments
 * write Sellmeier material compatible with refractiveindex.info nomenclature
-* mark surfshape functions whether they live in local or global coordinates
+* ~~mark surfshape functions whether they live in local or global coordinates~~
 * correct E-field refraction to Fresnel compatibility
 * ~~refer materials to local coordinate systems~~
 * ~~refer shapes to local coordinate systems~~
@@ -67,9 +66,9 @@
 * raybundle.clone() is not elegant: requires maintenance every time raybundle is modified
 * split parts in surfshape.intersect that are used for all surface types (coordinate transfromation) into base class functionality
 * ~~make all demos work again (with opticalElements)~~
-* repair examples in class file footers
-* make a unit test: set up system, calculate rays in Zemax and compare ray position results in all intermediate planes
-* ~~replace default arguments =[] in function headers with =None~~
+* ~~repair examples in class file footers~~ move them to unit tests
+* make ~a~several ~unit~system tests: set up system, calculate rays in Zemax and compare ray position results in all intermediate planes
+* ~~replace default arguments =[] in function headers with =None~~ (subst: == None to is None)
 * ~~remove outdated classes (opticalSystemOld etc)~~
 * remove #print from debugging
 * ~~check whether it is necessary that rasters put special rays (chief) at first raster positions~~
@@ -82,22 +81,31 @@
 * Volumes constrained by several surfaces and exactly one material
 * ~~Surface shapes are in local coordinates~~
 * nonseq has always fixed apertures, sequential optionally
-* ~~seq has a list of surfaces, that are to be hit one by one~~; nonseq searches itself (what about multiple hits of the same surface?)
+* ~~seq has a list of surfaces, that are to be hit one by one~~; nonseq searches itself (what about multiple hits of the same surface? maybe omit closed form solution and use numerical solution)
 * ~~Optical Element class for cemented lenses ?~~
 
 
 ## Core long term goals
+* aiming with XYUV matrices
+* real ray aiming
+* interface: Multi configurations (Delta of systems)? 
+     * Extra file in core code: calculate diff, provide diff and "calculate" new system from diff and old system
+     * Variables with different values between different configurations
+     * Check for cyclic dependencies
+* Load/Save/Persistence system
+* architecture of Load/Save/Persistence system for ClassWithOptimizableVariables (@fourbit suggested to think about pipe-filter architecture which is from the point of user experience very interesting)
 * investigate class structure to be simplified by design concepts of gang of four (Gamma, Helm, Johnson, Vlissides)
-* interface for freecad (systematically implement functionality)
 * Optimization: discrete for glass types, genetic/evolutionary algorithms
 * Image System data base and paraxial layout wizard
 * adaptors to physical classes for input/output => e.g. tikz output for optical system and ZMX import/export
-* adapt core so that non-sequential raytracing of 3D lenses becomes possible
+* ~~adapt core so that non-sequential raytracing of 3D lenses becomes possible~~
 * increase numerical efficiency
-* split up pyrate in a raytracing core and surrounding stuff
-* Convenience functions: simple lens systems should be as easy to set up as simple lens systems in Zemax
-* new Lens Editor GUI concept
-* real ray aiming
+* ~~split up pyrate in a raytracing core and surrounding stuff~~
+* ~~Convenience functions: simple lens systems should be as easy to set up as simple lens systems in Zemax~~
+* new Lens Editor GUI concept:
+      * tabular but with movable rows (accoring to raytracing list) 
+      * rows with reflect/refract flag
+      * if surfaces during raytracing are used more than once: parameters may only changed at first defining position of surface
 * concept to model vignetting during optimization
 
 ## RTFM
@@ -105,7 +113,7 @@
 * double check Quadratic form intersection, take care especially for possibly missing factors of 2
 * Pupil aiming for infinite object/image distance
 * long term goal: Fresnel coefficients, generalized for anisotropic media
-* long term goal: develop a pilot ray concept to replace the ABCD aiming formalism
+* ~~long term goal: develop a pilot ray concept to replace the ABCD aiming formalism~~
 * Use some pilot ray (in optical axis system) for calculating (exact) intersection points at each surface, calculate local curvature at intersection point and calculate focal power in $x, y$. Calculate also tilt (and maybe decenter) of pilot ray at each surface. Combine both results as a matrix product in a resulting XYUV matrix
 * ~~Consider whether XYUV matrices should be 4x4, 5x5, 6x6, or 7x7.~~ (4 + 2)x(4 + 2)
 * ~~add invariant form of dispersion to rtfm~~
