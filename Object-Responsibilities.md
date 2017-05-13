@@ -15,6 +15,6 @@
 ## Hierarchy
 
 * OpticalSystem consists of BackgroundMaterial, many OpticalElements, can trace an initial RayBundle through system
-* OpticalElements consists of Surfaces and Materials (with their respective connection), can trace an initial RayBundle through element; for sequential raytrace: one RayBundle is equivalent to one Surface-Material-Surface transfer
+* OpticalElements consists of Surfaces and Materials (with their respective connection), can trace an initial RayBundle through element; for sequential raytrace: one RayBundle is equivalent to one Surface-Material-Surface transfer; TODO: OpticalElements know the actual material transfer, therefore they should be responsible for calculating Fresnel coefficients
 * Surfaces know surShapes and Apertures; finalize raytrace by appending last point on RayBundle and making rays outside of aperture invalid (intersect; calls surShape intersect)
 * Materials propagate RayBundle (nextSurface known); reflect and refract at boundaries (actualSurface known)
