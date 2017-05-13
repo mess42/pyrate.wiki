@@ -103,9 +103,9 @@
 * ~~split up pyrate in a raytracing core and surrounding stuff~~
 * ~~Convenience functions: simple lens systems should be as easy to set up as simple lens systems in Zemax~~
 * new Lens Editor GUI concept:
-      * tabular but with movable rows (accoring to raytracing list) 
-      * rows with reflect/refract flag
-      * if surfaces during raytracing are used more than once: parameters may only changed at first defining position of surface
+     * tabular but with movable rows (accoring to raytracing list) 
+     * rows with reflect/refract flag
+     * if surfaces during raytracing are used more than once: parameters may only changed at first defining position of surface
 * concept to model vignetting during optimization
 
 ## RTFM
