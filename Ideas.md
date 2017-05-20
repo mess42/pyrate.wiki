@@ -1,3 +1,14 @@
+## Automatic differentiation
+
+Calculates via a sensitivity analysis the derivatives of a function with a low number of calculation steps from the
+functoin itself. Is or may be used for
+
+* Backpropagation algorithm of neural networks
+* Calculating derivatives of the merit function for Jacobian based local optimization
+* Calculating of XYUV matrices (with pilot ray and his buddies already somehow implemented)
+
+
+
 ## User interface
 These ideas should simplify the user-pyrate interaction. This means they should simplify the extraction of
 data from the optical system, the feed back of data into the system, and maybe in a distant future simplify
