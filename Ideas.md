@@ -7,7 +7,12 @@ functoin itself. Is or may be used for
 * Calculating derivatives of the merit function for Jacobian based local optimization
 * Calculating of XYUV matrices (with pilot ray and his buddies already somehow implemented)
 
+## Intervall constrained real variables
 
+* Should variables also be constrained to a real intervall? (OptimizableVariable)
+* There exists some transformations mapping intervall variables to (-inf, inf) and therefore both could be represented equally in the optimizer backend
+* What about complex variables? Decomposition in several real ones?
+* add parameter to OptimizableVariable (interval=...) and transform variable before throwing into optimizer backend
 
 ## User interface
 These ideas should simplify the user-pyrate interaction. This means they should simplify the extraction of
