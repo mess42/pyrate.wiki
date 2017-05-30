@@ -18,7 +18,22 @@ Distant goal:
 * Every change in the internal structure has to pass the unittests
 
 ## Speichern und Laden von Objektiven
+
 Status: pickles mag die optimierbaren Variablen nicht
+
+Vorschlag: jsonpickle seems like a usable solution also for recursive and complicated objects
+
+
+
+    import jsonpickle
+    import pprint
+
+    s = OpticalSystem()
+
+    fn = open("test.txt", "w")
+    fn.write(jsonpickle.encode(s))
+    fn.close()
+
 
 Ziel:
 * Lösung, die sowohl Optimierung als auch speichern ermöglicht und die Python-Design-Philosophie möglichst wenig verletzt, also wenig C++ Pointer Zeug enthält.
