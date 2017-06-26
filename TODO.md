@@ -2,10 +2,10 @@
 
 ## Licensing
 
-* TBD: Is there a chance to relax the licensing model to be compatible with FreeCAD (i.e. LGPLv2 or later)?
-* TBD: Is the GPLv2 or later appropriate for the manual?
-* TBD: Do the Github Terms of Service violate the GPL?
-* TBD: check whether http://refractiveindex.info allows inclusion of its material database
+* ~~TBD: Is there a chance to relax the licensing model to be compatible with FreeCAD (i.e. LGPLv2 or later)?~~ I think this is not necessary anymore since pyrate is only an addon to FreeCAD and not directly bundled with it
+* ~~TBD: Is the GPLv2 or later appropriate for the manual?~~ According to email: relax to CC SA ...
+* ~~TBD: Do the Github Terms of Service violate the GPL?~~ According to discussion not relevant
+* ~~TBD: check whether http://refractiveindex.info allows inclusion of its material database~~ According to website: It's public domain and you may copy and redistribute it even without permission (but maybe we should ask or writing a clone procedure of the git repo, which would be better than just copying)
 * TBD: The authors list in the header of each source file is annoying due to being up-to-date reasons: Is it possible to use an authors.txt file and only write the standard disclaimer into the file (together with a years range)?
 * TBD: is it possible to refer to the commit dates instead of writing a years range? (please provide an example)
 
