@@ -23,6 +23,16 @@
 * Provide FC-core interface class stub
 * Discuss useful interface between both to prevent FC interface from breaking after restructuring/refactoring of core
 
+## Source cleanups
+
+* write a header for every function and method
+* unify format of headers
+* split parts in surfshape.intersect that are used for all surface types (coordinate transfromation) into base class functionality
+* remove #print from debugging
+
+* Remove code doubling in opticalelement.seqtrace (i.e. splitting of rays)
+* Remove code doubling in reflect and refract procedures (isotropic materials, anisotropic materials)
+
 ## Core quick to do's
 
 
@@ -39,23 +49,22 @@
 * Check for algorithms that are valid without immersion
 * ~~Optical system has to calculate absolute positions of its surfaces (including tilt) referenced to a given coordinate system. (OK)~~
 * ~~Optical system has to calculate relative coordinate transforms (translation, rotation) between certain elements (OK)~~
-* Calculate coordinate transforms from ABCD/XYUV formalism
-* Calculate XYUV matrices as generalization of ABCD
+* ~~Calculate coordinate transforms from ABCD/XYUV formalism (OK, atm calced by pilotbundle first order properties)~~
+* ~~Calculate XYUV matrices as generalization of ABCD (OK)~~
+* Simplify XYUV matrix usage
 * ~~Raybundle.o array is referenced relative to the next surface vertex $\Rightarrow$ counter intuitive! (OK)~~
 * ~~Use absolute coordinates for 2D and 3D drawing procedures (OK)~~
 * every class one file
 * Plots of typical rayfans, wave aberration, Seidel coefficients, aberration plots vs pupil or field coordinates, PSF, image simulation, MTF, OTF
-* ZMX import (requires material database, requires a lot of reverse engineering)
-* ZMX export
+* ~~ZMX import (requires material database, requires a lot of reverse engineering) (OK, usable)~~
+* ZMX export (does this make sense? our concept allows much more degrees of freedom as you could save in a ZMX file)
 * ~~GRIN (propagate function also for other materials), has to be adapted to LocalCoordinates~~
-* anisotropic media (uniaxial [partly in rtfm], biaxial)
+* ~~anisotropic media (uniaxial [partly in rtfm], biaxial) (OK)~~ (to be tested)
 * ~~issue: getAllOptimizableVariables in opticalsystem? (OK)~~
 * include Fresnel formulas in refraction method -> polarization and field strength
-* make E-field and Wavevector the fundamental parameters of a raybundle. The direction shall not be stored, but dynamically calculated by a method. (The ray can easily calculate the Poynting vector direction from E and k only. Calculating the wavevector from S is a mess. So E and k must be the fundamental values. The method ensures the direction is always calculated from current values and up to date)
+* ~~make E-field and Wavevector the fundamental parameters of a raybundle. The direction shall not be stored, but dynamically calculated by a method. (The ray can easily calculate the Poynting vector direction from E and k only. Calculating the wavevector from S is a mess. So E and k must be the fundamental values. The method ensures the direction is always calculated from current values and up to date) (OK)~~
 * ~~traceToNextSurface should call surfaces, not its materials (OK)~~
-* write a header for every function and method
-* unify format of headers
-* rewrite functions with more than 5 arguments
+* ~~rewrite functions with more than 5 arguments (mostly eliminated)~~
 * write Sellmeier material compatible with refractiveindex.info nomenclature
 * ~~mark surfshape functions whether they live in local or global coordinates~~
 * correct E-field refraction to Fresnel compatibility
@@ -63,14 +72,12 @@
 * ~~refer shapes to local coordinate systems~~
 * ~~refer apertures to local coordinate systems~~
 * ~~material.propagate should consider apertures again (after aperture includes local coordinate systems)~~
-* raybundle.clone() is not elegant: requires maintenance every time raybundle is modified
-* split parts in surfshape.intersect that are used for all surface types (coordinate transfromation) into base class functionality
+* raybundle.clone() is not elegant: requires maintenance every time raybundle is modified (use deepcopy, see reflect and refract procedures)
 * ~~make all demos work again (with opticalElements)~~
 * ~~repair examples in class file footers~~ move them to unit tests
 * make ~a~several ~unit~system tests: set up system, calculate rays in Zemax and compare ray position results in all intermediate planes
 * ~~replace default arguments =[] in function headers with =None~~ (subst: == None to is None)
 * ~~remove outdated classes (opticalSystemOld etc)~~
-* remove #print from debugging
 * ~~check whether it is necessary that rasters put special rays (chief) at first raster positions~~
 * replace calculation of valid in constantindexglass.refract() : complex valued epsilons will never return real wavevectors; use damping criterion instead; damping can occur by both propagation and refraction; one check per propagate+refract cycle may be sufficient
 * infinite conjugate aiming
@@ -114,8 +121,8 @@
 * Pupil aiming for infinite object/image distance
 * long term goal: Fresnel coefficients, generalized for anisotropic media
 * ~~long term goal: develop a pilot ray concept to replace the ABCD aiming formalism~~
-* Use some pilot ray (in optical axis system) for calculating (exact) intersection points at each surface, calculate local curvature at intersection point and calculate focal power in $x, y$. Calculate also tilt (and maybe decenter) of pilot ray at each surface. Combine both results as a matrix product in a resulting XYUV matrix
-* ~~Consider whether XYUV matrices should be 4x4, 5x5, 6x6, or 7x7.~~ (4 + 2)x(4 + 2)
+* ~~Use some pilot ray (in optical axis system) for calculating (exact) intersection points at each surface, calculate local curvature at intersection point and calculate focal power in $x, y$. Calculate also tilt (and maybe decenter) of pilot ray at each surface. Combine both results as a matrix product in a resulting XYUV matrix~~
+* ~~Consider whether XYUV matrices should be 4x4, 5x5, 6x6, or 7x7.~~ 4x4 complex as long as there are no imag parts in the XX component, 6x6 else
 * ~~add invariant form of dispersion to rtfm~~
 * ~~add derivative of dispersion to rtfm/staging/pilot~~
 * add NA in XYUV: NA = k-bandwidth for given meridional plane
