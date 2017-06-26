@@ -33,6 +33,8 @@
 * Remove code doubling in opticalelement.seqtrace (i.e. splitting of rays)
 * Remove code doubling in reflect and refract procedures (isotropic materials, anisotropic materials)
 
+* Remove reference of factor of 2pi/lambda for k vectors
+
 ## Core quick to do's
 
 
