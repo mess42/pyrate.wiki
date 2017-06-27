@@ -25,10 +25,12 @@
 
 ## Source cleanups
 
-* write a header for every function and method
-* unify format of headers
-* split parts in surfshape.intersect that are used for all surface types (coordinate transfromation) into base class functionality
-* remove #print from debugging
+* Write a header for every function and method
+* Unify format of headers
+* Split parts in surfshape.intersect that are used for all surface types (coordinate transfromation) into base class functionality
+* Remove #print from debugging
+
+* Unify naming and interlink conventions between parts of OpticalElement and OpticalSystem
 
 * Remove code doubling in opticalelement.seqtrace (i.e. splitting of rays)
 * Remove code doubling in reflect and refract procedures (isotropic materials, anisotropic materials)
