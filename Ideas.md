@@ -7,6 +7,7 @@ thinks about GUI coupling). Therefore we should invent (or reuse) a logger class
 * Different logging levels ("err" is printed always; 0 is disabled; 1 prints only "warn"; 2 prints "warn", "info"; 3 prints all (inclusive "debug"); default = 2)
 * Different output streams (textfile, stdout, stderr, another logging process (maybe locked-in as observer), e.g. FreeCAD Log)
 * How about controlling of output of Exceptions or RuntimeWarnings?
+* Write name of throwing class (type + label) into log
 
 First steps should be to analyze whether there is such a functionality in core python already available. Best would
 be to have a base class which could be used to inherit from.
