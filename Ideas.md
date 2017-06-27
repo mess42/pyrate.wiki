@@ -1,3 +1,16 @@
+## Logging Class
+
+For future usage it is not useful to perform print commands for text outputs of the program (in particular if one
+thinks about GUI coupling). Therefore we should invent (or reuse) a logger class which brings the following features:
+
+* Different logging types ("err", "warn", "info", "debug") ordered by their priority
+* Different logging levels ("err" is printed always; 0 is disabled; 1 prints only "warn"; 2 prints "warn", "info"; 3 prints all (inclusive "debug"); default = 2)
+* Different output streams (textfile, stdout, stderr, another logging process (maybe locked-in as observer), e.g. FreeCAD Log)
+* How about controlling of output of Exceptions or RuntimeWarnings?
+
+First steps should be to analyze whether there is such a functionality in core python already available. Best would
+be to have a base class which could be used to inherit from.
+
 ## Automatic differentiation
 
 Calculates via a sensitivity analysis the derivatives of a function with a low number of calculation steps from the
