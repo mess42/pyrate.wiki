@@ -1,6 +1,6 @@
 ## Phase Space Formalism
 
-Just heard at the OSA2017. Check papers of Alois Herkommer from ITO about phase space aberration theory.
+Just heard at the OSA IODC 2017, and earlier at OSA FO 2015. Phase space aberration theory.
 
 * Needs a base ray concept (we have one)
 * Needs insertion of some dummy surfaces (no problem)
@@ -11,7 +11,11 @@ Just heard at the OSA2017. Check papers of Alois Herkommer from ITO about phase 
 * Needs some visualization for general XYUV aberrations
 
 See "High order surface aberration contributions from phase space analysis of differential rays"
-by Bo Chen and Alois M. Herkommer, Optics Express 24, 5934 (2016) and other works of both authors. 
+by Bo Chen and Alois M. Herkommer, Optics Express 24, 5934 (2016).
+See also "Generalized Aldis theorem for calculating aberration contributions in freeform systems" by
+Bo Chen and Alois M. Herkommer, Optics Express 24, 26999 (2016).
+
+* In the last paper there is a freeform device given (including dummy surfaces) with an entrance pupil at the global coordinate system and all surfaces defined with respect to it. Also it only needs a collimated bundle in several entrance angles denoting the field points. The surfaces are biconics. Maybe it is useful to implement this system as a demo system and try to calculate the aberrations from the paper.
 
 ## Logging Class
 
