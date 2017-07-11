@@ -1,3 +1,18 @@
+## Phase Space Formalism
+
+Just heard at the OSA2017. Check papers of Alois Herkommer from ITO about phase space aberration theory.
+
+* Needs a base ray concept (we have one)
+* Needs insertion of some dummy surfaces (no problem)
+* Needs construction of ABCD matrices (also working)
+* Needs real raytrace for some ray grid
+* Needs paraxial raytrace for same ray grid
+* Can distuingish transverse aberrations components in the image coming from different surfaces
+* Needs some visualization for general XYUV aberrations
+
+See "High order surface aberration contributions from phase space analysis of differential rays"
+by Bo Chen and Alois M. Herkommer, Optics Express 24, 5934 (2016) and other works of both authors. 
+
 ## Logging Class
 
 For future usage it is not useful to perform print commands for text outputs of the program (in particular if one
