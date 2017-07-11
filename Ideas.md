@@ -1,4 +1,4 @@
-## Phase Space Formalism
+## Phase Space Per Surface Aberration Formalism
 
 Just heard at the OSA IODC 2017, and earlier at OSA FO 2015. Phase space aberration theory.
 
