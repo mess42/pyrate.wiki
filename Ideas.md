@@ -5,8 +5,8 @@ Just heard at the OSA IODC 2017, and earlier at OSA FO 2015. Phase space aberrat
 * Needs a base ray concept (we have one)
 * Needs insertion of some dummy surfaces (no problem)
 * Needs construction of ABCD matrices (also working)
-* Needs real raytrace for some ray grid
-* Needs paraxial raytrace for same ray grid
+* Needs real raytrace for some ray grid (no problem)
+* Needs paraxial raytrace for same ray grid (no problem)
 * Can distuingish transverse aberrations components in the image coming from different surfaces
 * Needs some visualization for general XYUV aberrations
 
@@ -15,23 +15,23 @@ by Bo Chen and Alois M. Herkommer, Optics Express 24, 5934 (2016).
 See also "Generalized Aldis theorem for calculating aberration contributions in freeform systems" by
 Bo Chen and Alois M. Herkommer, Optics Express 24, 26999 (2016).
 
-* In the last paper there is a freeform device given (including dummy surfaces) with an entrance pupil at the global coordinate system and all surfaces defined with respect to it. Also it only needs a collimated bundle in several entrance angles denoting the field points. The surfaces are biconics. Maybe it is useful to implement this system as a demo system and try to calculate the aberrations from the paper.
+* ~In the last paper there is a freeform device given (including dummy surfaces) with an entrance pupil at the global coordinate system and all surfaces defined with respect to it. Also it only needs a collimated bundle in several entrance angles denoting the field points. The surfaces are biconics. Maybe it is useful to implement this system as a demo system~ and try to calculate the aberrations from the paper.
 
-## Logging Class
+## ~Logging Class~
 
-For future usage it is not useful to perform print commands for text outputs of the program (in particular if one
-thinks about GUI coupling). Therefore we should invent (or reuse) a logger class which brings the following features:
+~For future usage it is not useful to perform print commands for text outputs of the program (in particular if one
+thinks about GUI coupling). Therefore we should invent (or reuse) a logger class which brings the following features:~
 
-* Different logging types ("err", "warn", "info", "debug") ordered by their priority
-* Different logging levels ("err" is printed always; 0 is disabled; 1 prints only "warn"; 2 prints "warn", "info"; 3 prints all (inclusive "debug"); default = 2)
-* Different output streams (textfile, stdout, stderr, another logging process (maybe locked-in as observer), e.g. FreeCAD Log)
+* ~Different logging types ("err", "warn", "info", "debug") ordered by their priority~
+* ~Different logging levels ("err" is printed always; 0 is disabled; 1 prints only "warn"; 2 prints "warn", "info"; 3 prints all (inclusive "debug"); default = 2)~
+* Different output streams (~textfile, stdout, stderr,~ another logging process (maybe locked-in as observer), e.g. FreeCAD Log)
 * How about controlling of output of Exceptions or RuntimeWarnings?
-* Write name of throwing class (type + label) into log
+* ~Write name of throwing class (type + label) into log~
 * See e.g. https://docs.python.org/2/library/logging.html
 * This best practice guide may be also interesting: https://fangpenlin.com/posts/2012/08/26/good-logging-practice-in-python/
 
-First steps should be to analyze whether there is such a functionality in core python already available. Best would
-be to have a base class which could be used to inherit from.
+~First steps should be to analyze whether there is such a functionality in core python already available. Best would
+be to have a base class which could be used to inherit from.~
 
 ## Automatic differentiation
 
