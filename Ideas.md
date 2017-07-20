@@ -1,3 +1,21 @@
+One meeting with Ralf and two new ideas. Sometimes it is useful to talk to other people :-)
+
+## Surface Class Calculation Backend
+
+* In order to make a C calculation available, introduce a separate backend for calculating intersections/sags/grads/Hessian and other surface quantities
+* For this it is probably necessary to introduce a separate BackendBase class which has a certain interface
+* Further as standard backend we will use the Python one
+* Other possibilities are C, Fortran and so on
+* An advantage would be to use existing C code which was originally intended to be used with other design programs
+
+## ZMX Export
+
+* An ZMX export from our geometry philosophy is difficult
+* Although it is still possible to export the geometry by refering to a global reference system and writing every surface in the sequence in the form thickness -> CB surfn CB^(-1) -> -thickness and therefore construct a faksimile geometry
+* The intended interface would be: z = ZMXExport(global_coordinate_system, optical_system, sequence)
+
+
+
 ## Phase Space Per Surface Aberration Formalism
 
 Just heard at the OSA IODC 2017, and earlier at OSA FO 2015. Phase space aberration theory.
