@@ -1,5 +1,24 @@
 # TODO
 
+## EuroScipy 2017
+
+* intersectNearPilot(pilotbundle, raybundle)
+* parabolicApproximation(x0, x)
+* opticalelement.calcXYUV durch backend interface ersetzen: moeglichkeiten a) pilot und seine kumpels b) autodiff c) ... (sorgfaeltig aendern: d.h. absondern und in backend reinfaken)
+* 9x9 matrices (X, Re(K), Im(K)) x (...)
+* flake8
+* draw2d gefuellt
+
+backend auf opticalsystem ebene. optical system stellt trace-funktion bereit:
+
+* [(x1, k1), (x2, k2), ..., (xn, kn)] = os.trace(x0, k0) (vielleicht rueckgabe als hitlist dict)
+dann benutzt backend die trace-funktion, um daraus first-order eigenschaften abzuleiten
+XYUV[hitlist] = dtrace(xn, kn)
+
+pyopencl
+loopy
+
+
 ## Licensing
 
 * ~~TBD: Is there a chance to relax the licensing model to be compatible with FreeCAD (i.e. LGPLv2 or later)?~~ I think this is not necessary anymore since pyrate is only an addon to FreeCAD and not directly bundled with it
