@@ -1,3 +1,11 @@
+## Object creation and serialization from dictionary
+
+* For interaction with some user interface it is necessary that different objects can be represented as a dict
+* This means a class should return a dict describing its structure to be reconstructable
+* This also means the class can be created from that mentioned dict
+* This is also useful for serialization with yaml
+
+
 One meeting with Ralf and two new ideas. Sometimes it is useful to talk to other people :-)
 
 ## Surface Class Calculation Backend
