@@ -1,3 +1,11 @@
+## Surface Shape Calculations by Sympy
+
+* Create static variables for expressions which are shared between all instances of one class
+* They should be calculated by sympy to avoid calculation errors
+* Unit test? Hand Calculation?
+* (The reason is that for some classes there are still no gradients or Hessians available due to the high effort for calculation and copy&paste implementation)
+
+
 ## Object creation and serialization from dictionary
 
 * For interaction with some user interface it is necessary that different objects can be represented as a dict
