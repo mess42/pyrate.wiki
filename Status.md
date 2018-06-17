@@ -66,13 +66,20 @@ Status:
 * Class with optimizable variables (container of optimizable variables and further classes with optimizabel variables)
 * Optimizer class (with merit function, update function during optimization; specific backend)
 * Pickups are constrained exactly
+* Optimizer Backends (ParticleSwarm, Scipy, SimulatedAnnealing, ...)
+* Interval Contraints
 
 Ziel:
-* Konzept zur Übergabe von Zwangsbedingungen an den Optimierer
+* ~Konzept zur Übergabe von Zwangsbedingungen an den Optimierer~
 * Bereitstellung häufiger solves als fertige Funktionen
-* Constrained variables? Transformation to unconstrained?
+* ~Constrained variables? Transformation to unconstrained?~
 
 Konkretisierung:
 * Die aktuellen Pickus halten dann Vorgaben streng ein und koennen auch vom Optimierer verwendet werden
 * Das fuehrt zu ggf. zu instabilen Meritfunktionen
 * Besser (ist das wirklich besser?) Pickups weich als constraints mit Lagrange-Multiplikatoren implementieren
+
+## ZMX IO
+
+* Input moeglich
+* Output nicht
