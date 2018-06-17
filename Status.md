@@ -40,19 +40,23 @@ Ziel:
 * Idealerweise nur mit mainstream-Paketen wie numpy; Diese werden mit sehr hoher Wahrscheinlichkeit in ein paar Jahren noch unterstützt und auf neue python-Versionen gehoben
 
 
-## Asphären
+## Asphären und Freiformen
 Status: 
-* Bisher nur Kegelschnitte möglich
+* Explizite Freiformen z(x, y) moeglich
+* insbesondere ZernikeFringe, Biconic
+* Polynomielle Asphaeren
+* Linearkombinationen
+* ~Bisher nur Kegelschnitte möglich~
 
 Ziel:
-* Entwicklung eines iterativen Verfahrens zur Schnittpunkt-Berechnung von Geraden mit Asphären
-* Implementierung einer Mutterklasse für ~Asphären~ polynomielle Freiformen
+* ~Entwicklung eines iterativen Verfahrens zur Schnittpunkt-Berechnung von Geraden mit Asphären~
+* ~Implementierung einer Mutterklasse für Asphären polynomielle Freiformen~
 * ~Implementierung polynomielle Asphäre~
 
 Fernziel:
-* Implementierung verschiedener Asphären- und Freiform-Beschreibungen
-(Forbes mild & stark, polynomielle Freiform, Zernike sag, ... )
-* Linearkombinationen? Grundform + Abweichung1 + ...
+* ~Implementierung verschiedener Asphären- und Freiform-Beschreibungen~
+(Forbes mild & stark, ~polynomielle Freiform~, ~Zernike sag~, ... )
+* ~Linearkombinationen? Grundform + Abweichung1 + ...~
 
 
 
