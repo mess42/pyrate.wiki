@@ -1,5 +1,9 @@
 # TODO
 
+## Neueste Entwicklungen
+
+* Uebernahme von github durch Microsoft: Wie verfahren wir jetzt?
+
 ## EuroScipy 2017
 
 * intersectNearPilot(pilotbundle, raybundle)
