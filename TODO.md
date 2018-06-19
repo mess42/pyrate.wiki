@@ -1,8 +1,18 @@
 # TODO
 
-## Neueste Entwicklungen
+## Neueste Entwicklungen/Diskussionsbedarf
 
 * Uebernahme von github durch Microsoft: Wie verfahren wir jetzt?
+* aiming: Preliminaries
+   * Pilotkonzept OK, aber Nutzbarkeit Scheisse: Waer gut wenn das Pilotbundle automatisch gefunden werden wuerde
+   * CalcXYUV-Matrix-Konzept teilweise umgesetzt; aber unhandlich; am besten Auslagern in Analysis-Klassen (Code Doppelung vermeiden)
+   * Sampling Klassen auch mit selbst-gewaehlten Punkten und Normierung Fuettern. Einkuerzen nachtraeglich (entweder durch Normierungsfestlegung oder durch Zuschnitt).
+* aiming: Umsetzung
+   * Klasse mit field and pupil sampling
+   * Collimated und Divergent Bundles sollen verschwinden und duch entsprechende Wahl der Aim Optionen festgelegt werden
+   * Brauchen sinnvolle Standardeinstellungen (auch fuers Malen und Spot usw.)
+   * Vielleicht Convenience-Funktionen bereitstellen
+
 
 ## EuroScipy 2017
 
