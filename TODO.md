@@ -1,8 +1,11 @@
 # TODO
 
-## Neueste Entwicklungen/Diskussionsbedarf
+## Neueste Entwicklungen/Diskussionsbedarf/Weiterentwicklung
 
 * Uebernahme von github durch Microsoft: Wie verfahren wir jetzt?
+* Handling: Staendiger Wechsel zwischen RayPath und RayBundle und Listen derselben scheisse
+* Handling: Staendiger Wechsel zwischen OpticalElement und OpticalSystem scheisse
+* Schlecht: RayBundle und RayPath kennen die Sequence nicht mehr; macht Umrechnen von Werten zwischen Koordinatensystemen schwer
 * aiming: Preliminaries
    * Pilotkonzept OK, aber Nutzbarkeit Scheisse: Waer gut wenn das Pilotbundle automatisch gefunden werden wuerde
    * CalcXYUV-Matrix-Konzept teilweise umgesetzt; aber unhandlich; am besten Auslagern in Analysis-Klassen (Code Doppelung vermeiden)
