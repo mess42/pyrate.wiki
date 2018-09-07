@@ -1,3 +1,33 @@
+# From issue for updating pipy setup
+
+@joha2  the simplest way I know is conda. But conda also has it's difficulties. In case you want to try it:
+- install miniconda (3.6)
+- during install conda asks if it should add a entry in bashrc (accept that and afterwards replace the entry with something like this: (this makes sure conda is really totally seperated from the system and only gets activated if you type `initConda`)
+
+`alias initConda='export PATH="/home/lo/conda/bin:$PATH"'
+
+for ubuntu18.04 you will also need to add a hack to get a useable freecad:
+`alias initConda='export QT_STYLE_OVERRIDE=gtk2&&export PATH="/home/lo/conda/bin:$PATH"'`
+
+then start a new terminal and type:
+`initConda`
+
+and create a new environment with freecad:
+`conda create -n freecad freecad scipy sympy pyyaml -c conda-forge`
+
+(as you can see, you can add several packages which should be part of the environment. This can be done also later with pip, but conda is the saver way to get more difficult dependencies installed)
+
+once that is done the commands to activate that environment are printed. Once the freecad-env is actiavted start freecad with `FreeCAD`. I guess this should be all.
+
+to install and try pyrate, best install it with pip pip works for conda-environments like it does for your system. So you won't touch the system installed python-packages... you can also install scipy, sympy,
+
+
+------------------------------------------------------------------------------------------------
+
+I also tested with py3 and found some obvious problems. Maybe you can have a look: https://github.com/joha2/pyrate/pull/38
+
+
+
 # Implementation of Coordinate Systems
 Coordinate and Field Sample stuff goes here
 The following functionality of the local coordinate systems gives the opportunity to create connected parts by implementing them as childs of others. All with the same color are parent and child compared to the upper level.
