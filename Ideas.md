@@ -8,6 +8,8 @@
 
 ## Object creation and serialization from dictionary
 
+* Separate creation (factory methods) and serialization (getDictionary) of aperture, shape, surface, ... from Optimizable variables (they are accessible via listOptimizableVariables) and can also modified from there. 
+
 * For interaction with some user interface it is necessary that different objects can be represented as a dict
 * This means a class should return a dict describing its structure to be reconstructable
 * This also means the class can be created from that mentioned dict
