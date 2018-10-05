@@ -1,3 +1,11 @@
+## Structural Changes
+
+* Pool of OptimizableVariables with ids as reference
+   * Pro: Decoupling optimizable variables from object hierarchy 
+   * Pro: this might also be useful for multiconfigs (deep/swallow copy of pool)
+   * Con: Pool always have to be referenced within class with optimizable variables (how to do that usefriendly?)
+* Decompose OptimizableVariables into different types and provide converter functions
+
 ## Surface Shape Calculations by Sympy
 
 * Create static variables for expressions which are shared between all instances of one class
